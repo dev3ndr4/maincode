@@ -1,0 +1,43 @@
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.python-version
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.uv/
+
+# Node/React
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+.stylelintcache
+pnpm-debug.log*
+.pnpm-store/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
+# (Keep Dockerfiles, but ignore local data volumes if any)
+mongodb_data/
+
+# Environment
+.env
+.env.development
+.env.production
+.env.local
